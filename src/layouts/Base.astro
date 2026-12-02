@@ -32,6 +32,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={SITE.title} />
+    <!-- Text and data mining rights reserved (EU 2019/790 Art. 4); see /.well-known/tdmrep.json -->
+    <meta name="tdm-reservation" content="1" />
     <slot name="head" />
   </head>
   <body>
